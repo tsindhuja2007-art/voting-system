@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1 class="title">🔐 Admin Control Panel</h1>
+
+  <img src="images/logo.png" class="logo">
+
+  <input type="password" id="pass" placeholder="Enter Admin Password">
+
+  <button onclick="login()">Login</button>
+
+  <p id="adminMsg"></p>
+
+  <div id="adminArea" style="display:none;">
+
+    <h3>⚙️ Controls</h3>
+
+    <button onclick="startVoting()">▶️ Start Voting</button>
+
+    <button onclick="stopVoting()">🛑 Stop Voting</button>
+
+    <button onclick="showResult()">📊 Show Results</button>
+
+    <button onclick="logout()">🚪 Logout</button>
+
+    <h3>📈 Results</h3>
+
+    <pre id="result"></pre>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

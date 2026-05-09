@@ -1,0 +1,240 @@
+body {
+
+  font-family: Arial;
+
+  text-align: center;
+
+  background: url("images/bg.png");
+
+  background-size: cover;
+
+  background-repeat: no-repeat;
+
+  background-attachment: fixed;
+}
+
+
+
+/* HOME PAGE */
+
+.home-container {
+
+  background: rgba(255,255,255,0.95);
+
+  width: 350px;
+
+  margin: 140px auto;
+
+  padding: 30px;
+
+  border-radius: 15px;
+}
+
+
+
+/* MAIN BOX */
+
+.container {
+
+  background: rgba(255,255,255,0.95);
+
+  padding: 20px;
+
+  margin: 20px auto;
+
+  width: 360px;
+
+  border-radius: 12px;
+}
+
+
+
+/* TITLE */
+
+.title {
+
+  color: #ff5733;
+}
+
+
+
+/* LOGO */
+
+.logo {
+
+  width: 80px;
+}
+
+
+
+/* INPUTS */
+
+input,
+select {
+
+  display: block;
+
+  width: 90%;
+
+  margin: 8px auto;
+
+  padding: 8px;
+}
+
+
+
+/* CANDIDATES */
+
+.candidate {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin: 10px 0;
+}
+
+
+
+.candidate img {
+
+  width: 55px;
+
+  height: 55px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+}
+
+
+
+.cname {
+
+  flex: 1;
+
+  text-align: left;
+
+  font-weight: bold;
+}
+
+
+
+/* BUTTONS */
+
+button {
+
+  padding: 7px 12px;
+
+  border: none;
+
+  border-radius: 6px;
+
+  background: #3498db;
+
+  color: white;
+
+  cursor: pointer;
+}
+
+
+
+button:hover {
+
+  background: #2980b9;
+}
+
+
+
+/* HOME BUTTONS */
+
+.home-btn {
+
+  width: 90%;
+
+  margin-top: 20px;
+
+  padding: 14px;
+
+  font-size: 18px;
+}
+
+
+
+/* ADMIN BUTTON */
+
+.admin-btn {
+
+  background: #8e44ad;
+}
+
+
+
+.admin-btn:hover {
+
+  background: #6c3483;
+}
+
+
+
+/* GREEN SELECT */
+
+.selected {
+
+  background: green !important;
+}
+
+
+
+/* SUBMIT */
+
+.submit-btn {
+
+  margin-top: 15px;
+
+  width: 90%;
+
+  background: #27ae60;
+}
+
+
+
+.submit-btn:hover {
+
+  background: #219150;
+}
+
+
+
+/* MESSAGE */
+
+#msg,
+#adminMsg {
+
+  font-weight: bold;
+
+  margin-top: 10px;
+
+  color: red;
+}
+
+
+
+/* RESULT */
+
+#result {
+
+  background: #f4f4f4;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  margin-top: 10px;
+
+  white-space: pre-wrap;
+
+  text-align: left;
+}

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <title>Student Voting</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1 class="title">
+    🏫 MIT College Election Portal
+  </h1>
+
+  <img src="images/logo.png" class="logo">
+
+  <input type="text"
+         id="username"
+         placeholder="Enter Name">
+
+  <input type="text"
+         id="regno"
+         placeholder="Register Number">
+
+  <select id="dept">
+
+    <option value="">
+      Select Department
+    </option>
+
+    <option>IT</option>
+    <option>ECE</option>
+    <option>Robotics</option>
+    <option>CT</option>
+
+  </select>
+
+
+  <select id="year">
+
+    <option value="">
+      Select Year
+    </option>
+
+    <option>1st Year</option>
+    <option>2nd Year</option>
+    <option>3rd Year</option>
+    <option>4th Year</option>
+
+  </select>
+
+
+
+  <!-- PRESIDENT -->
+
+  <h3>🎓 President</h3>
+
+  <div class="candidate">
+
+    <img src="images/Karthikeyan.jpg">
+
+    <span class="cname">
+      KARTHIKEYAN
+    </span>
+
+    <button onclick="selectVote('president','A',this)">
+      Vote
+    </button>
+
+  </div>
+
+
+
+  <div class="candidate">
+
+    <img src="images/Gowri.jpg">
+
+    <span class="cname">
+      GOWRI
+    </span>
+
+    <button onclick="selectVote('president','B',this)">
+      Vote
+    </button>
+
+  </div>
+
+
+
+  <div class="candidate">
+
+    <img src="images/Suresh.jpg">
+
+    <span class="cname">
+      SURESH
+    </span>
+
+    <button onclick="selectVote('president','C',this)">
+      Vote
+    </button>
+
+  </div>
+
+
+
+  <!-- VP -->
+
+  <h3>📚 Vice President</h3>
+
+  <div class="candidate">
+
+    <img src="images/Siva.jpg">
+
+    <span class="cname">
+      SIVA
+    </span>
+
+    <button onclick="selectVote('vp','A',this)">
+      Vote
+    </button>
+
+  </div>
+
+
+
+  <div class="candidate">
+
+    <img src="images/Gopinath.jpg">
+
+    <span class="cname">
+      GOPINATH
+    </span>
+
+    <button onclick="selectVote('vp','B',this)">
+      Vote
+    </button>
+
+  </div>
+
+
+
+  <div class="candidate">
+
+    <img src="images/Mithun.jpg">
+
+    <span class="cname">
+      MITHUN
+    </span>
+
+    <button onclick="selectVote('vp','C',this)">
+      Vote
+    </button>
+
+  </div>
+
+
+
+  <button class="submit-btn"
+          onclick="submitVote()">
+
+    Submit Vote
+
+  </button>
+
+  <p id="msg"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
